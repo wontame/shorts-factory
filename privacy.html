@@ -10,25 +10,33 @@
 <nav><a href="./">윤가네쇼츠공장</a><a href="#en">English</a></nav>
 <h1>개인정보처리방침</h1>
 <p>시행일: 2026년 12월 25일</p>
-<p>윤가네쇼츠공장은 운영자의 PC에서만 실행되는 개인용 프로그램이며, YouTube API 서비스를 사용합니다. Google이 정보를 다루는 방법은 <a href="https://www.google.com/policies/privacy">Google 개인정보처리방침</a>에서 볼 수 있습니다.</p>
-<h2>읽는 정보와 쓰는 곳</h2>
+<p>윤가네쇼츠공장은 운영자의 PC에서만 실행되는 개인용 프로그램이며, YouTube API 서비스를 사용합니다. 영상을 만들어 올리는 <b>제작 프로그램</b>과 채널 성과를 보는 <b>채널 관리 프로그램</b>, 두 개로 이루어져 있습니다. Google이 정보를 다루는 방법은 <a href="https://www.google.com/policies/privacy">Google 개인정보처리방침</a>에서 볼 수 있습니다.</p>
+<h2>권한과 쓰는 곳</h2>
 <ul>
-<li><b>동영상 업로드 권한:</b> 사용자가 고른 영상, 제목, 설명을 사용자의 채널에 올리는 데만 씁니다.</li>
-<li><b>YouTube 읽기 권한:</b> 채널 이름과 영상 목록, 조회수 같은 공개 숫자와 영상 상태를 읽어 화면에 보여 줍니다.</li>
-<li><b>YouTube 분석 읽기 권한:</b> 시청 시간과 시청 지속 기록을 읽어 화면에 보여 줍니다.</li>
-<li><b>로그인 정보:</b> Google이 주는 접속 토큰만 받습니다. Google 비밀번호는 받거나 저장하지 않습니다.</li>
+<li><b>동영상 업로드</b> (youtube.upload): 영상과 표지, 제목, 설명, 태그, 카테고리, 공개 상태, AI 사용 표시를 사용자의 채널에 올립니다. 사용자가 누를 때 올리며, 자동 업로드를 켜고 시작한 제작은 완성되면 올립니다. 기본값은 비공개입니다.</li>
+<li><b>YouTube 읽기</b> (youtube.readonly): 채널 이름, 구독자 수, 영상 목록, 조회수와 좋아요 수, 댓글 수를 읽어 보여 줍니다. 비공개 영상과 예약 영상의 목록과 상태도 읽습니다.</li>
+<li><b>YouTube 관리</b> (youtube.force-ssl): 이미 올린 영상의 제목과 표지를 바꿉니다. 사용자가 누를 때만 합니다. Google의 허용 화면에는 댓글 관리도 함께 나오지만, 이 권한으로 댓글을 읽거나 쓰거나 지우지 않고 영상을 지우지도 않습니다.</li>
+<li><b>YouTube 분석 읽기</b> (yt-analytics.readonly): 시청 시간, 시청 비율, 구독자 증감, 유입 경로를 읽어 보여 줍니다.</li>
+<li><b>수익 읽기</b> (yt-analytics-monetary.readonly): 날짜별 예상 수익을 읽어 화면에 합계를 보여 줍니다.</li>
 </ul>
+<p>Google 비밀번호는 받거나 저장하지 않습니다.</p>
 <h2>저장</h2>
-<p>토큰과 채널 기록은 프로그램이 실행되는 PC에만 저장합니다. 운영자가 따로 두는 서버는 없습니다.</p>
+<p>로그인 토큰(다시 쓰는 토큰 포함)과 채널 기록은 프로그램이 실행되는 PC에만 저장합니다. 운영자가 따로 두는 서버는 없습니다.</p>
 <h2>공유</h2>
-<p>정보를 팔거나 광고에 쓰지 않습니다. 다른 회사에 보내는 경우는 하나입니다. 급상승 알림을 켜면 영상 제목, 조회수 변화, 영상 주소를 사용자가 직접 연결한 텔레그램 대화로 보냅니다. 알림은 언제든 끌 수 있습니다.</p>
+<p>정보를 팔거나 광고에 쓰지 않습니다. 사용자가 켜거나 누를 때 아래 서비스로 보냅니다.</p>
+<ul>
+<li><b>텔레그램:</b> 알림을 켜면 채널 이름, 영상 제목과 주소, 조회수, 시청 시간, 업로드 일정과 상태를 사용자가 연결한 대화로 보냅니다.</li>
+<li><b>Google Gemini:</b> 제목 후보를 요청하면 채널 이름, 영상 제목, 조회수, 설명 앞부분을 보냅니다.</li>
+<li><b>Anthropic Claude:</b> 닮은 소재 후보를 요청하면 채널 이름, 영상 제목, 조회수, 평균 시청 비율을 보냅니다. 제작을 돕는 AI가 PC에 저장된 채널 보고를 읽으면 예상 수익을 포함한 그 내용도 전달될 수 있습니다.</li>
+</ul>
 <h2>쿠키와 광고</h2>
 <p>광고를 넣지 않으며, 추적용 쿠키를 쓰지 않습니다. 이 안내 페이지는 GitHub Pages에 있어 GitHub가 접속 기록을 남길 수 있습니다.</p>
 <h2>연결 끊기와 삭제</h2>
 <ul>
-<li>프로그램의 <b>연결 해제</b>를 누르면 Google에 준 권한을 취소하고 PC의 토큰을 바로 지웁니다.</li>
+<li>프로그램에서 채널 연결을 끊으면 Google에 권한 취소를 요청하고 그 프로그램의 토큰을 바로 지웁니다.</li>
 <li><a href="https://security.google.com/settings/security/permissions">Google 보안 설정</a>에서도 권한을 취소할 수 있습니다.</li>
-<li>연결이 끊긴 채널의 기록은 7일 안에 지웁니다. 프로그램에서 바로 지울 수도 있습니다.</li>
+<li>채널 관리 프로그램은 연결이 끊긴 채널의 기록을 7일 안에 지웁니다. 바로 지울 수도 있습니다.</li>
+<li>제작 프로그램은 조회수 기록을 40일쯤 뒤에 지웁니다. 채널 보고와 업로드 기록은 자동으로 지우지 않으며, 사용자가 PC에서 직접 지워야 합니다.</li>
 </ul>
 <h2>문의</h2>
 <p><a href="https://github.com/wontame/shorts-factory/issues">GitHub 문의 게시판</a>에 남겨 주세요. 누구나 볼 수 있으니 개인정보는 적지 마세요.</p>
@@ -36,13 +44,17 @@
 <section lang="en" id="en">
 <h2>Privacy Policy (English)</h2>
 <p>Effective: December 25, 2026</p>
-<p>윤가네쇼츠공장 (Yungane Shorts Factory) is a personal program that runs only on its operator's PC and uses YouTube API Services. See also the <a href="https://www.google.com/policies/privacy">Google Privacy Policy</a>.</p>
+<p>윤가네쇼츠공장 (Yungane Shorts Factory) is personal software that runs only on its operator's PC and uses YouTube API Services. It has two parts: a production program and a channel management program. See also the <a href="https://www.google.com/policies/privacy">Google Privacy Policy</a>.</p>
 <ul>
-<li><b>Data accessed and why:</b> upload access, to upload the videos, titles and descriptions you choose to your channel; read access, to show your channel name, video list, public counts and video status; analytics read access, to show watch time and retention. We receive access tokens from Google, never your password.</li>
-<li><b>Storage:</b> tokens and channel records are stored only on the PC running the program. There is no operator server.</li>
-<li><b>Sharing:</b> data is not sold or used for advertising. If you turn on surge alerts, the video title, change in views and video link are sent to the Telegram chat you connected. You can turn this off at any time.</li>
+<li><b>youtube.upload:</b> uploads videos, thumbnails and their details (title, description, tags, category, visibility, AI disclosure) to your channel, when you ask or when you start a production with automatic upload turned on. Private by default.</li>
+<li><b>youtube.readonly:</b> reads your channel name, subscriber count, video list (including private and scheduled videos), and view, like and comment counts.</li>
+<li><b>youtube.force-ssl:</b> changes the title or thumbnail of an uploaded video, only when you ask. It is not used to read, write or delete comments, or to delete videos.</li>
+<li><b>yt-analytics.readonly:</b> reads watch time, retention, subscriber changes and traffic sources.</li>
+<li><b>yt-analytics-monetary.readonly:</b> reads daily estimated revenue to show totals on screen.</li>
+<li><b>Storage:</b> login tokens (including refresh tokens) and channel records are stored only on the PC running the software. There is no operator server. Your Google password is never received.</li>
+<li><b>Sharing:</b> data is not sold or used for advertising. When you turn on or request the feature, data is sent to: Telegram (channel name, video titles and links, views, watch time, upload schedule and status); Google Gemini, for title ideas (channel name, video titles, views, start of the description); Anthropic Claude, for similar topic ideas (channel name, video titles, views, average percentage viewed). If the production AI reads the channel report saved on the PC, its contents, including estimated revenue, may also reach Anthropic.</li>
 <li><b>Cookies and ads:</b> no ads and no tracking cookies. GitHub, which hosts this page, may keep access logs.</li>
-<li><b>Revoking and deletion:</b> "연결 해제" (Disconnect) in the program revokes access and deletes the token right away. You can also revoke access on the <a href="https://security.google.com/settings/security/permissions">Google security settings page</a>. Records of a disconnected channel are deleted within 7 days, or at once from within the program.</li>
+<li><b>Revoking and deletion:</b> disconnecting a channel asks Google to revoke access and deletes that program's token right away. You can also revoke access on the <a href="https://security.google.com/settings/security/permissions">Google security settings page</a>. The channel management program deletes records of a disconnected channel within 7 days, or at once if you ask. The production program deletes view history after about 40 days; its channel report and upload records are not deleted automatically and must be deleted by the user on the PC.</li>
 <li><b>Contact:</b> <a href="https://github.com/wontame/shorts-factory/issues">GitHub issues</a> (public, so please leave out personal information).</li>
 </ul>
 </section>
